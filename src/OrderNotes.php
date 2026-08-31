@@ -42,6 +42,9 @@ class OrderNotes extends Plugin
             'orderNotes' => OrderNotesService::class,
         ]);
 
+        // Commerce 5: this hook does not allow HTML output. We only register
+        // assets/JS here; OrderNotes.js mounts the notes UI into #orderHistoryTab
+        // (still present on commerce/orders/_history.twig in Commerce 5).
         Craft::$app->getView()->hook('cp.commerce.order.edit', function(&$context) {
             if (Craft::$app->getRequest()->getIsCpRequest()) {
                 /** @var Order $order */

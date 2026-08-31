@@ -18,9 +18,18 @@ composer require superbig/craft-ordernotes
 
 Then go to **Settings → Plugins** and install Order Notes.
 
+## Upgrading from 2.x
+
+Order Notes **5.0.0** requires Craft 5.5+, Commerce 5.0+, and PHP 8.2+. There are no plugin schema migrations beyond the existing `ordernotes` table (`schemaVersion` remains `2.0.0`).
+
+1. Update your project to Craft 5.5+ / Commerce 5 / PHP 8.2+.
+2. `composer require superbig/craft-ordernotes:^5.0` (or update the constraint and run `composer update`).
+3. Run Craft’s migrations / apply project config as usual for the CMS upgrade.
+4. Confirm the plugin is enabled under **Settings → Plugins**.
+
 ## Quick Start
 
-Once installed, a notes panel appears on every Commerce order edit screen. Type a message, optionally check "Notify customer", and submit.
+Once installed, a notes panel appears on the **Order History** tab of every Commerce order edit screen. Type a message, optionally check "Notify customer", and submit.
 
 ## Using Order Notes in Templates
 
@@ -90,10 +99,11 @@ return [
 ];
 ```
 
-Email templates receive `order` (Commerce Order) and `note` (OrderNotesModel) as variables.
+Email templates receive `order` (Commerce Order) and `note` (OrderNotesModel) as variables. See `sample-email/_email.twig` for a starting point.
 
 ## Support
 
 - [GitHub Issues](https://github.com/sjelfull/craft-ordernotes/issues)
+- [Changelog](https://github.com/sjelfull/craft-ordernotes/blob/master/CHANGELOG.md)
 
 Brought to you by [Superbig](https://superbig.co)

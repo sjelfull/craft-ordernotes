@@ -18,7 +18,8 @@
     ],
     "support": {
         "docs": "https://github.com/sjelfull/craft-ordernotes/blob/master/README.md",
-        "issues": "https://github.com/sjelfull/craft-ordernotes/issues"
+        "issues": "https://github.com/sjelfull/craft-ordernotes/issues",
+        "source": "https://github.com/sjelfull/craft-ordernotes"
     },
     "license": "proprietary",
     "authors": [
@@ -49,6 +50,7 @@
         "hasCpSettings": true,
         "hasCpSection": false,
         "schemaVersion": "2.0.0",
+        "changelogUrl": "https://raw.githubusercontent.com/sjelfull/craft-ordernotes/master/CHANGELOG.md",
         "class": "superbig\\ordernotes\\OrderNotes"
     },
     "minimum-stability": "dev",
