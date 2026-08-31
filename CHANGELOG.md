@@ -1,16 +1,27 @@
 # Changelog
 
-## 3.0.0 - 2026-02-13
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
+
+## 5.0.0 - 2026-08-31
+
+> {warning} This release requires Craft CMS 5.5+, Craft Commerce 5.0+, and PHP 8.2+.
+
 ### Added
-- Craft 5 + Commerce 5 support
-- Template usage documentation for front-end order notes display
+- Craft CMS 5.5+ and Craft Commerce 5 support ([#15](https://github.com/sjelfull/craft-ordernotes/pull/15))
+- Template usage documentation for front-end order notes display (`craft.orderNotes`)
+- CI: MySQL + Postgres Pest matrix, PHPStan, and ECS
 
 ### Fixed
-- Order note timestamps now respect user's configured timezone
+- Order note timestamps now respect the user’s configured timezone
 
 ### Changed
-- Requires Craft CMS 5.5+ and Commerce 5.0+
-- Requires PHP 8.2+
+- Requires Craft CMS `^5.5`, Craft Commerce `^5.0`, and PHP `^8.2`
+- Control panel order notes continue to mount on Commerce’s order edit screen via the `cp.commerce.order.edit` hook (asset/JS registration) into `#orderHistoryTab`, which remains present in Commerce 5
+
+### Notes
+- Plugin `schemaVersion` remains `2.0.0` — no database schema changes from the 2.x `ordernotes` table
 
 ## 2.0.4 - 2020-08-21
 ### Fixed

@@ -33,3 +33,9 @@ it('has settings', function() {
         ->and($settings->notifyEmailTemplateText)->toBe('')
         ->and($settings->notifyEmailSubject)->toBe('');
 })->skip(fn() => OrderNotes::getInstance() === null, 'Plugin not installed in test environment');
+
+it('keeps schemaVersion 2.0.0 for the Craft 5 release', function() {
+    $plugin = OrderNotes::getInstance();
+
+    expect($plugin->schemaVersion)->toBe('2.0.0');
+})->skip(fn() => OrderNotes::getInstance() === null, 'Plugin not installed in test environment');
